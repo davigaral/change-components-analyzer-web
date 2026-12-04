@@ -110,3 +110,4 @@ st.caption(
     "Change Components Analyzer · Versión inicial de desarrollo. "
     "Comprueba siempre la alineación espacial y la codificación de NoData."
 )
+
